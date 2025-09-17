@@ -1,5 +1,4 @@
 A. Test   unitaires + code covergae
---
 B. Tests d'intégration
 C. Tests End 2 End
 D. Tests physiques
