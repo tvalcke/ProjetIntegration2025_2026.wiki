@@ -1,1 +1,1 @@
-Ola, soy Manuel
+Comment   faire pour installer votre projet. (Pas un manuel d'utilisation !)
