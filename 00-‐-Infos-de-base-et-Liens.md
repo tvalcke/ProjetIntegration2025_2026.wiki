@@ -8,4 +8,5 @@
 ### C. lien vers l'application <br>
 ### D. lien vers le gestionnaire de sources <br>
 ### E. lien vers le gestionnaire de tâches <br>
+https://github.com/users/tvalcke/projects/2
 ### F. lien vers le gestionnaire de temps <br>
