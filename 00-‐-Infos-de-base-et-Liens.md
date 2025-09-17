@@ -1,6 +1,6 @@
 ### A. Membres du groupe + nom du projet + idée du projet <br>
 - Thomas Girboux
-- Tristan Valke
+- Tristan Valcke
 - Thomas Preat
 - Denis Sabaceag
 - Arnaud Roquet
