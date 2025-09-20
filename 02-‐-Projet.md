@@ -1,4 +1,9 @@
 ### A. Description textuelle complète permettant de BIEN comprendre l'objectif du projet <br>
+
+Le projet consiste à concevoir et à construire un prototype de fontaine domestique équipée d'un débitmètre (ou d'un autre outil de mesure) afin de mesurer la quantité d'eau utilisée. L'idée principale est de quantifier les volumes d'eau consommés lors de l'utilisation (par exemple, pour le refroidissement, l'arrosage ou toute autre utilisation liée à la fontaine), puis d'utiliser ces données pour estimer l'impact en termes de plastique évité, en particulier si l'utilisation de bouteilles en plastique (ou d'emballages jetables) est remplacée.
+
+Le dispositif doit, d'une part, capturer le débit d'eau avec une précision suffisante (volume, débit) et, d'autre part, traiter ces données pour en tirer des mesures exploitables : par exemple, le volume total d'eau distribué sur une période donnée, une comparaison avec l'utilisation équivalente de bouteilles en plastique, et donc le calcul de la quantité de plastique économisée. Le prototype comprendra un système matériel (capteur/débitmètre/calcul du temps d'écoulement, microcontrôleur, écran ou interface d'affichage et transmetteur pour transmettre les données) et un logiciel pour la collecte, l'analyse et la visualisation des données. À terme, l'idée est de connecter plusieurs prototypes à une base de données commune et d'afficher le volume total de plastique économisé par toutes les machines.
+
 ### A (suite). Maquettes ou schémas en support <br>
 ### B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes <br>
 ### C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …) <br>
