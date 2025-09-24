@@ -16,8 +16,12 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
 - Utilisation/setup de la pompe
 - Premier draft de site d'admin
 - Premier draft de l'appli mobile
+
+
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
 --
+
+
 Pour rappel :
 *** Bon découpage, triées,   avec code unique approprié   pour une US
 *** Titre clair et complet
