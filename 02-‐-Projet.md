@@ -5,6 +5,9 @@ Le projet consiste à concevoir et à construire un prototype de fontaine domest
 Le dispositif doit, d'une part, capturer le débit d'eau (volume, débit) et, d'autre part, traiter ces données pour en tirer des mesures exploitables : par exemple, le volume total d'eau distribué sur une période donnée, une comparaison avec l'utilisation équivalente de bouteilles en plastique, et donc le calcul de la quantité de plastique économisée. Le prototype comprendra un système matériel (capteur/débitmètre/calcul du temps d'écoulement, microcontrôleur, écran ou interface d'affichage et transmetteur pour transmettre les données) et un logiciel pour la collecte, l'analyse et la visualisation des données. À terme, l'idée est de connecter plusieurs prototypes à une base de données commune et d'afficher le volume total de plastique économisé par toutes les machines.
 
 ### A (suite). Maquettes ou schémas en support <br>
+
+<img width="1068" height="712" alt="SchemaUtil" src="https://github.com/user-attachments/assets/06d7821b-62ce-44b9-be9b-afb1e3a5e3aa" />
+
 ### B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes <br>
 
 Au niveau des Objectifs de Développement Durable :
