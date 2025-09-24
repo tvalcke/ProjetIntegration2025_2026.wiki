@@ -13,7 +13,9 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
 - Epic 2 : Site d'admin
 - Epic 3 : Appli mobile
 ### C. Liste ordonnée par ordre de priorité de toutes les User stories imaginées
-
+- Utilisation/setup de la pompe
+- Premier draft de site d'admin
+- Premier draft de l'appli mobile
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
 --
 Pour rappel :
