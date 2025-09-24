@@ -4,6 +4,10 @@ Il faut être capable de parcourir aisément et dans l'ordre de priorité toutes
 Il est intéressant de commencer par découper d'abord en Epic (gros groupe de fonctionnalités liées à un concept)
 
 ### A. Liste et description des différents types d'utilisateurs <br>
+
+- Etudiants
+- Professeurs
+- Personnes travaillant à l'EPHEC
 ### B. Liste des Epic imaginés <br>
 ### C. Liste ordonnée par ordre de priorité de toutes les User stories imaginées
 
