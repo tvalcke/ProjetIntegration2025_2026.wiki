@@ -10,9 +10,8 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
 - Personnes travaillant à l'EPHEC
 ### B. Liste des Epic imaginés <br>
 - Epic 1 : Machine Physique
-- Epic 2 : Interface sur l'écran de la fontaine
-- Epic 3 : Site d'admin
-- Epic 4 : Appli mobile
+- Epic 2 : Site d'admin
+- Epic 3 : Appli mobile
 ### C. Liste ordonnée par ordre de priorité de toutes les User stories imaginées
 
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
