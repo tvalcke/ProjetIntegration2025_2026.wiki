@@ -18,26 +18,14 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
   - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
   - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
 
-* _**<ins>US-001 : Faire couler de l'eau</ins>**_
+* _**<ins>US-002 : Compteur sur l'écran de la Fontaine</ins>**_
   - En tant qu'utilisateur
-  - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
-  - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
-
-* _**<ins>US-001 : Faire couler de l'eau</ins>**_
-  - En tant qu'utilisateur
-  - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
-  - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
-
-* _**<ins>US-001 : Faire couler de l'eau</ins>**_
-  - En tant qu'utilisateur
-  - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
-  - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
+  - Je souhaite avoir une interface visuelle directement sur la fontaine
+  - Afin de voir la quantité d'eau utilisée ainsi que la quantité de plastique économisé
 
 
 
-Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
----
-
+### Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
 
 Pour rappel :
 
