@@ -24,26 +24,26 @@ Au fur et à mesure, description suffisante des User Stories les plus prioritair
 
 Pour rappel :
 
-*** Bon découpage, triées,   avec code unique approprié   pour une US
+- Bon découpage, triées,   avec code unique approprié   pour une US
 
-*** Titre clair et complet
+- Titre clair et complet
 
-*** Epic auquel elle appartient
+- Epic auquel elle appartient
 
-***   Estimation de la valeur   de la US pour le client
+- Estimation de la valeur   de la US pour le client
 
-*** Description claire et complète avec maquettes
+- Description claire et complète avec maquettes
 
-*** Liste des critères d'acceptation (definition   of done) idéalement sous forme de scénarios
+- Liste des critères d'acceptation (definition   of done) idéalement sous forme de scénarios
 
 
 Avant (voire pendant) le   sprint planning meeting :
 
-*** Liste   et analyse technique de   ce qui est nécessaire à savoir pour bien réaliser la US comme attendu
+- Liste   et analyse technique de   ce qui est nécessaire à savoir pour bien réaliser la US comme attendu
 
-***   Décomposition de la US en sous-tâches techniques
+- Décomposition de la US en sous-tâches techniques
 
 
 Pendant le sprint planning   meeting :
 
-***   Estimation de la complexité de la US (en points, voire en heures)
+- Estimation de la complexité de la US (en points, voire en heures)
