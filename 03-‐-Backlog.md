@@ -18,6 +18,21 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
   - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
   - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
 
+* _**<ins>US-001 : Faire couler de l'eau</ins>**_
+  - En tant qu'utilisateur
+  - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
+  - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
+
+* _**<ins>US-001 : Faire couler de l'eau</ins>**_
+  - En tant qu'utilisateur
+  - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
+  - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
+
+* _**<ins>US-001 : Faire couler de l'eau</ins>**_
+  - En tant qu'utilisateur
+  - Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
+  - Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
+
 
 
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
