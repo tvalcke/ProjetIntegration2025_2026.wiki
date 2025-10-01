@@ -13,10 +13,10 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
 - Epic 2 : Site d'admin
 - Epic 3 : Appli mobile
 ### C. Liste ordonnée par ordre de priorité de toutes les User stories imaginées
-- US-001 : Faire couler de l'eau
-** En tant qu'utilisateur
-** Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
-** Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
+* US-001 : Faire couler de l'eau
+> En tant qu'utilisateur
+> Je souhaite pouvoir appuyer sur un bouton qui activera une pompe
+> Afin de pouvoir remplir ma gourde/verre/etc... avec de l'eau venant de la fontaine
 
 
 
