@@ -6,7 +6,7 @@ Le dispositif doit, d'une part, capturer le débit d'eau (volume, débit) et, d'
 
 ### A (suite). Maquettes ou schémas en support <br>
 
-<img width="1068" height="712" alt="SchemaUtil" src="https://github.com/user-attachments/assets/06d7821b-62ce-44b9-be9b-afb1e3a5e3aa" />
+<img width="700" height="600" alt="SchemaUtil" src="https://github.com/user-attachments/assets/06d7821b-62ce-44b9-be9b-afb1e3a5e3aa" />
 
 ### B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes <br>
 
