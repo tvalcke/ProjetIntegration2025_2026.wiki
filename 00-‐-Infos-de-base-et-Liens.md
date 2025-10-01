@@ -10,3 +10,4 @@
 ### E. lien vers le gestionnaire de tâches <br>
 https://github.com/users/tvalcke/projects/2
 ### F. lien vers le gestionnaire de temps <br>
+https://app.clockify.me/shared/68dcf5e91fd063030b8b1c42
