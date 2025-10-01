@@ -23,6 +23,7 @@ Au fur et à mesure, description suffisante des User Stories les plus prioritair
 
 
 Pour rappel :
+
 *** Bon découpage, triées,   avec code unique approprié   pour une US
 
 *** Titre clair et complet
@@ -35,10 +36,14 @@ Pour rappel :
 
 *** Liste des critères d'acceptation (definition   of done) idéalement sous forme de scénarios
 
+
 Avant (voire pendant) le   sprint planning meeting :
+
 *** Liste   et analyse technique de   ce qui est nécessaire à savoir pour bien réaliser la US comme attendu
 
 ***   Décomposition de la US en sous-tâches techniques
 
+
 Pendant le sprint planning   meeting :
+
 ***   Estimation de la complexité de la US (en points, voire en heures)
