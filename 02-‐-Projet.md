@@ -10,6 +10,8 @@ Le dispositif doit, d'une part, capturer le débit d'eau (volume, débit) et, d'
 
 ### B. Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes <br>
 
+A COMPLETER, REEL BUT DE LA FONTAINE
+
 Au niveau des Objectifs de Développement Durable :
 
 - ODD 6 (Eau propre et assainissement) : le projet participe à une meilleure conscience de la consommation d’eau, encourager son usage raisonné et diminuer le gaspillage. En mesurant précisément l’eau utilisée, on peut sensibiliser les usagers à limiter les utilisations inefficaces.
@@ -21,6 +23,8 @@ Au niveau des Objectifs de Développement Durable :
 - ODD 13 (Lutte contre le changement climatique) : bien que plus indirect, la réduction de la production, du transport et de l’élimination du plastique contribue à diminuer les émissions de gaz à effet de serre associées. De plus, améliorer l’efficacité de l’usage de l’eau (et éviter de transporter de l’eau embouteillée) peut avoir un effet favorable sur l’empreinte carbone.
 
 ### C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …) <br>
+
+A COMPLETER
 
 - Nous devons faire un système de création de session pour la connexion à la machine, ce que nous n'avons jamais fait auparavant
 - Budget limité face au besoin d'acheter ou de se procurer du matériel physique pour la fontaine
