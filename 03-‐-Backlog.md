@@ -35,6 +35,12 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
   - Afin de me rendre compte de l’impact écologique
 
 
+* _**<ins>US-002 : Allocation des machines</ins>**_
+  - En tant qu'administrateur
+  - Je souhaite avoir accès à une page réservée
+  - Afin de pouvoir allouer les différentes fontaines aux différents établissements
+
+
 ***
 
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
