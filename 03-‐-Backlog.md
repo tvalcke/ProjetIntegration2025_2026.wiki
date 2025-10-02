@@ -34,8 +34,7 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
   - Je souhaite pouvoir consulter sur le site public les statistiques globales (litres d’eau distribués, bouteilles plastiques économisées)
   - Afin de me rendre compte de l’impact écologique
 
-
-* _**<ins>US-002 : Allocation des machines</ins>**_
+* _**<ins>US-005 : Allocation des machines</ins>**_
   - En tant qu'administrateur
   - Je souhaite avoir accès à une page réservée
   - Afin de pouvoir allouer les différentes fontaines aux différents établissements
