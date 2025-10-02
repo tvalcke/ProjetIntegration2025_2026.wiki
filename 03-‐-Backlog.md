@@ -25,12 +25,12 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
   - Afin de voir la quantité d'eau utilisée ainsi que la quantité de plastique économisé
 
 * _**<ins>US-003 : Capteur de niveau d’eau</ins>**_
-  - En tant qu'utilisateur
+  - En tant qu'administrateur
   - Je souhaite que la fontaine soit équipée d’un capteur de niveau d’eau
   - Afin d’être sûr qu’elle puisse toujours délivrer de l’eau et que le personnel soit alerté quand il faut recharger
 
 * _**<ins>US-004 : Consultation des statistiques globales</ins>**_
-  - En tant qu’étudiant ou professeur
+  - En tant qu’utilisateur
   - Je souhaite pouvoir consulter sur le site public les statistiques globales (litres d’eau distribués, bouteilles plastiques économisées)
   - Afin de me rendre compte de l’impact écologique
 
