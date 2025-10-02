@@ -40,6 +40,12 @@ Il est intéressant de commencer par découper d'abord en Epic (gros groupe de f
   - Afin de pouvoir allouer les différentes fontaines aux différents établissements
 
 
+* _**<ins>US-006 : Administration des données</ins>**_
+  - En tant qu'administrateur
+  - Je souhaite avoir accès à une page réservée
+  - Afin de pouvoir monitorer, gérer et modifier les données des fontaines
+
+
 ***
 
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
