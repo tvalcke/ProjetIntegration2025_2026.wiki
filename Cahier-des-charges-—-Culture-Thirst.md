@@ -1,4 +1,3 @@
-# Cahier des charges — *Culture Thirst*
 
 ## 1. Résumé du projet
 
@@ -171,4 +170,4 @@ Le MVP couvre l'ensemble des fonctionnalités principales (petite app) :
 ---
 
 
-*Document généré par IA pour le projet Culture Thirst — prêt à être ajusté selon vos préférences.*
+*Document généré par IA pour le projet Culture Thirst*
