@@ -168,6 +168,26 @@ Le MVP couvre l'ensemble des fonctionnalités principales (petite app) :
 * **Maintenance matérielle** : capteurs qui dérivent, besoin de calibrage.
 
 ---
+<html><body>
+<!--StartFragment--><html><head></head><body>
+ID | Fonctionnalité | User Story (US) | Tâches techniques principales | Priorité
+-- | -- | -- | -- | --
+US1 | Inscription & Authentification | En tant qu’étudiant, je veux créer un compte et m’identifier pour suivre mes bouteilles économisées. | - Implémenter Firebase Auth (email + mot de passe)- Écran d’inscription et connexion RN- Stockage profil utilisateur dans Firebase- Gestion des erreurs / validations- Option : photo de profil et établissement | 🟥 Haute
+US2 | Profil utilisateur | En tant qu’étudiant, je veux voir mon nombre de bouteilles économisées, mon meilleur classement et mes poèmes débloqués. | - Écran profil avec stats temps réel- Récupération des données users depuis Firebase- Composant "poèmes débloqués" (affichage / liste)- Calcul du meilleur classement (champ dérivé ou historique) | 🟧 Moyenne
+US3 | Scan du QR code (fontaine) | En tant qu’étudiant, je veux scanner un QR code sur la fontaine pour enregistrer ma consommation d’eau. | - Intégrer un module de scan QR React Native (Expo BarcodeScanner ou VisionCamera)- Lecture du fountainID + génération de session utilisateur- Envoi événement à Firebase / Cloud Function- Gestion des erreurs (QR invalide, réseau, etc.) | 🟥 Haute
+US4 | Communication fontaine ↔ backend | En tant qu’équipe technique, je veux que la fontaine envoie la quantité d’eau consommée liée à l’utilisateur. | - Firmware ESP32 : lecture débitmètre, conversion L, envoi HTTPS POST {userId, liters}- Authentification par token fountain- Cloud Function pour traitement et validation- Test bout en bout (fontaine → app) | 🟥 Haute
+US5 | Conversion litres → bouteilles | En tant qu’utilisateur, je veux que mes litres consommés soient convertis en bouteilles économisées automatiquement. | - Fonction de conversion liters -> floor(liters)- Incrémentation de users.totalBottles- Mise à jour leaderboards- Test unitaire Cloud Function | 🟧 Moyenne
+US6 | Déblocage de poèmes | En tant qu’étudiant, je veux débloquer un poème à chaque bouteille économisée. | - Création collection poems dans Firebase- Logique de déblocage séquentielle/aléatoire- Stockage poèmes débloqués dans profil user- Interface d’affichage poèmes- Notification push “Poème débloqué 🎉” | 🟧 Moyenne
+US7 | Classement des étudiants | En tant qu’étudiant, je veux consulter mon classement et celui des autres étudiants de mon établissement. | - Structure leaderboards/studentsBySchool dans Firebase- Requêtes temps réel (listener)- Écran classement RN (top 10 / recherche utilisateur)- Filtre (jour / semaine / mois / total) | 🟥 Haute
+US8 | Classement des établissements | En tant qu’utilisateur, je veux voir le classement des établissements selon le total de bouteilles économisées. | - Calcul total schools.totalBottles dans backend- Listener temps réel sur classement global- Écran classement établissements RN- Option : lien vers profil établissement | 🟧 Moyenne
+US9 | Notifications & gamification | En tant qu’étudiant, je veux recevoir des notifications lorsque je débloque un poème ou monte dans le classement. | - Intégrer Firebase Cloud Messaging- Cloud Function pour envoi notifs- Templates de notifications (poème, classement)- Badge système (10, 50, 100 bouteilles) | 🟩 Basse
+US10 | Dashboard administrateur | En tant qu’admin, je veux gérer les fontaines et consulter les statistiques globales. | - Page web React hébergée sur Firebase Hosting- Authentification admin- Liste des fontaines et stats par école- Export CSV (consommations)- Statut en temps réel (fontaines actives) | 🟧 Moyenne
+US11 | Sécurité & anti-fraude | En tant que système, je veux éviter les abus (faux scans, surconsommation, etc.). | - Vérification des tokens dans Cloud Functions- Limite X litres/minute- Signature côté fontaine- Alertes d’anomalies (Cloud Logging) | 🟥 Haute
+US12 | Mode hors-ligne & résilience | En tant qu’utilisateur, je veux que mon app garde mes données même sans connexion et synchronise après. | - Caching Firebase local (persistence)- Queue des événements offline- Re-synchronisation à la reconnexion | 🟩 Basse
+US13 | Interface & UX globale | En tant qu’utilisateur, je veux une app fluide, simple et motivante. | - Design minimal (Expo + Tailwind RN)- Navigation par onglets (Profil / Classement / Poèmes / Scan)- Splash screen & onboarding- Accessibilité & performances | 🟧 Moyenne
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 *Document généré par IA pour le projet Culture Thirst*
