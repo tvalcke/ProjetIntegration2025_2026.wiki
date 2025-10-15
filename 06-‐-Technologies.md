@@ -2,7 +2,7 @@ Pour chaque technologie utilisée, la citer, expliquer son intérêt, justifier 
 Et donc lister, expliquer et comparer en indiquant directement vos sources les alternative envisageables (des tableaux roisés peuvent s'avérer efficace)  
 Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel électronique, serveurs, outils devops, outils testing,  etc…
 
-## Backend – FastAPI (Python)
+# Backend – FastAPI (Python)
 
 Pour le backend, nous avons choisi FastAPI.
 
@@ -13,7 +13,7 @@ FastAPI nous permet de créer rapidement une API REST pour faire le lien entre l
 Nous avons hésité avec Flask, également très populaire en Python, mais celui-ci est plus minimaliste et demande souvent d’ajouter plusieurs modules pour atteindre le même niveau de fonctionnalités. Django REST Framework était une autre option, mais il est plus adapté à des projets web lourds avec gestion de modèles complexes, ce qui ne correspondait pas à nos besoins.
 
 
-## Frontend – ReactJS
+# Frontend – ReactJS
 
 Pour la partie interface utilisateur, nous avons choisi ReactJS.
 
