@@ -5,6 +5,7 @@ Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel élec
 ### Backend – FastAPI (Python)
 
 Pour le backend, nous avons choisi FastAPI.
+
 Étant donné que notre projet tourne sur un Raspberry Pi, utiliser Python nous semblait évident : c’est un langage déjà bien intégré à l’IoT, simple à manipuler et parfaitement compatible avec les bibliothèques de gestion de capteurs.
 
 FastAPI nous permet de créer rapidement une API REST pour faire le lien entre les fontaines et notre interface web, garantissant de bonnes performances grâce à la gestion asynchrone.
