@@ -2,7 +2,7 @@ Pour chaque technologie utilisée, la citer, expliquer son intérêt, justifier 
 Et donc lister, expliquer et comparer en indiquant directement vos sources les alternative envisageables (des tableaux roisés peuvent s'avérer efficace)  
 Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel électronique, serveurs, outils devops, outils testing,  etc…
 
-# Backend – FastAPI (Python)
+## Backend – FastAPI (Python)
 
 Pour le backend, nous avons choisi FastAPI.
 
@@ -13,7 +13,7 @@ FastAPI nous permet de créer rapidement une API REST pour faire le lien entre l
 Nous avons hésité avec Flask, également très populaire en Python, mais celui-ci est plus minimaliste et demande souvent d’ajouter plusieurs modules pour atteindre le même niveau de fonctionnalités. Django REST Framework était une autre option, mais il est plus adapté à des projets web lourds avec gestion de modèles complexes, ce qui ne correspondait pas à nos besoins.
 
 
-# Frontend – ReactJS
+## Frontend – ReactJS
 
 Pour la partie interface utilisateur, nous avons choisi ReactJS.
 
@@ -23,7 +23,7 @@ React s’intègre très bien avec Firebase, que nous utilisons comme base de do
 Nous avons envisagé Vue.js ou Angular, mais React offre un excellent compromis entre simplicité, flexibilité et performance. Il bénéficie aussi d’une communauté très active et d’un grand nombre de bibliothèques utiles (par exemple pour les graphiques ou les animations).
 
 
-# Base de données – Firebase
+## Base de données – Firebase
 
 Pour la gestion et le stockage des données, nous avons retenu Firebase.
 
@@ -31,3 +31,14 @@ L’un des gros avantages de Firebase est son mode temps réel, ce qui nous perm
 
 Firebase offre également des modules d’authentification et d’hébergement si on veut faire évoluer le projet vers une application plus complète.
 Nous avons envisagé d’utiliser MariaDB ou PostgreSQL, mais ces solutions demandent plus de configuration serveur et ne sont pas pensées pour le temps réel dans leur version de base. Firebase est donc pour nous le choix le plus simple et le plus cohérent avec notre stack React/JS.
+
+
+## Partie matérielle
+
+Côté matériel, nous utilisons un Raspberry Pi 5.
+
+Le besoin d'un Pi 5 se justifie par l'utilisation d'un écran embarqué à la fontaine, nécessitant donc un appareil plus puissant afin d'afficher les animations plus conséquentes de notre site.
+
+Nous utilisons également une pompe pour faire sortir l'eau, ainsi qu'un flotteur pour savoir quand le réservoir est vide.
+
+L'armature de la fontaine sera faite en bois, afin de garantir un montage facile et peu couteux, facilement adaptable si un changement se présente au niveua physique
