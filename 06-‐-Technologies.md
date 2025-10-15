@@ -47,8 +47,9 @@ L'armature de la fontaine sera faite en bois, afin de garantir un montage facile
 ## Outils et workflow
 
 Pour le développement collaboratif, nous utilisons GitHub pour le versionnement du code et la gestion des branches.
+Github Projects nous sert pour la gestion des tâches et l'organisation des sprints.
 
 Nous utilisons Clockify comme gestionnaire de temps, il est gratuit et facile d'utilisation, permettant de répartir le temps passé sur différentes tâches séparées par tags.
 
 Nous utilisons également docker pour le déploiement, lui aussi facile d'utilisation, isolé et reproductible.
-Il reste léger avec des images simple à gérer et à reconstruire.
+Il reste léger avec des images simple à gérer et à reconstruire, cela facilite le déploiement, éventuellement de manière automatique.
