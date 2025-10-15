@@ -11,3 +11,23 @@ Pour le backend, nous avons choisi FastAPI.
 FastAPI nous permet de créer rapidement une API REST pour faire le lien entre les fontaines et notre interface web, garantissant de bonnes performances grâce à la gestion asynchrone.
 
 Nous avons hésité avec Flask, également très populaire en Python, mais celui-ci est plus minimaliste et demande souvent d’ajouter plusieurs modules pour atteindre le même niveau de fonctionnalités. Django REST Framework était une autre option, mais il est plus adapté à des projets web lourds avec gestion de modèles complexes, ce qui ne correspondait pas à nos besoins.
+
+
+### Frontend – ReactJS
+
+Pour la partie interface utilisateur, nous avons choisi ReactJS.
+
+C’est un framework JavaScript orienté composants, ce qui nous permet de construire une interface claire, modulaire et facilement maintenable. Dans notre cas, l’application web sert principalement à la page d'administration.
+
+React s’intègre très bien avec Firebase, que nous utilisons comme base de données, et facilite les échanges avec notre API via des requêtes HTTP.
+Nous avons envisagé Vue.js ou Angular, mais React offre un excellent compromis entre simplicité, flexibilité et performance. Il bénéficie aussi d’une communauté très active et d’un grand nombre de bibliothèques utiles (par exemple pour les graphiques ou les animations).
+
+
+### Base de données – Firebase
+
+Pour la gestion et le stockage des données, nous avons retenu Firebase.
+
+L’un des gros avantages de Firebase est son mode temps réel, ce qui nous permet d’afficher immédiatement sur le front-end les volumes d’eau consommés sans avoir à recharger la page. L’outil est aussi sans serveur, donc pas besoin de configurer ou de maintenir une base manuellement — ce qui est un vrai plus pour un projet d'intégration où l'on doit déjà passer beaucoup de temps sur d'autres aspects.
+
+Firebase offre également des modules d’authentification et d’hébergement si on veut faire évoluer le projet vers une application plus complète.
+Nous avons envisagé d’utiliser MariaDB ou PostgreSQL, mais ces solutions demandent plus de configuration serveur et ne sont pas pensées pour le temps réel dans leur version de base. Firebase est donc pour nous le choix le plus simple et le plus cohérent avec notre stack React/JS.
