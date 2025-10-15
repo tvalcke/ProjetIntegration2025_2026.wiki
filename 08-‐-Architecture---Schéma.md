@@ -2,6 +2,8 @@ Expliquer   comment votre projet est construit (ajouter des points si utile).
 --
 A. Quels sont vos schémas de   fonctionnement, vos schémas réseaux, électronique, DB, UML, etc...
 
+<img width="1000" height="750" alt="Architecture" src="https://github.com/user-attachments/assets/f99432d1-404e-4024-a37e-47bcfc818d4d" />
+
 (https://wokwi.com/ ajouter schema electronique)
 
 B. Expliquer comment votre   application est structurée
