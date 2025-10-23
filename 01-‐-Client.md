@@ -10,7 +10,6 @@ La base d'utilisateurs cible peut être toute personne passant devant la fontain
 ### C. Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions <br>
 
 1. Réunion avec Bruno, le 17 octobre
-    * Test
-    * Test
+    * Rajouter une fonction qui permet de voir l'utilisation individuelle de chaque fontaine pour voir les tendendances d'utilisation, cela pourrait servir à rajouter des fontaines aux endroits solicités, retirer ou déplacer une fontaine très peu utilisée.
+    * Afficher les économies que les étudiants effectuent en utilisant la fontaine en comparant par exemple au prix d'une bouteille d'eau du ditributeur.
 
-2. Réunion Test
