@@ -28,3 +28,46 @@ firebase init hosting
 firebase deploy
 ```
 Après, l'app disponible en ligne avec HTTPS automatique, reliée directement à la base de données Firestore
+
+---------------------------------------------------
+
+# MAIS
+
+---------------------------------------------------
+
+### Ajustements et alternatives à prévoir
+
+Actuellement, notre solution **Firebase Hosting + FastAPI sur Raspberry Pi** fonctionne bien pour le prototype. Cependant, il y a quelques points à prendre en compte pour que tout se passe au mieux :  
+
+#### 1. CORS et accès à l’API
+Le front React est hébergé sur Firebase Hosting tandis que FastAPI tourne sur le Raspberry Pi. Il faudra donc **configurer correctement CORS** sur FastAPI pour que le front puisse communiquer avec le backend.  
+Sans cette configuration, les appels API risquent d’être bloqués par le navigateur pour des raisons de sécurité.
+
+#### 2. Accès externe et HTTPS
+Pour que l’application web fonctionne hors du réseau local, le Raspberry Pi doit être accessible depuis Internet.  
+Deux solutions possibles :  
+- **Ouvrir un port** sur notre box/routeur et sécuriser l’accès avec HTTPS (par exemple via Let’s Encrypt).  
+- Utiliser un **tunnel sécurisé** (Cloudflare Tunnel, Ngrok…) pour exposer l’API sans se compliquer avec la config réseau.
+
+#### 3. Maintenance et fiabilité
+Comme le backend tourne sur le Raspberry Pi, il n’est pas managé. Une panne ou une mise à jour du Pi peut interrompre l’accès à l’API.  
+
+Si le projet devait évoluer et être utilisé par plusieurs écoles/ entreprises, il serait préférable de **déplacer le backend sur un serveur cloud** (Railway ou Render par exemple), compatible Python/FastAPI. Cela simplifie la maintenance, garantit un accès HTTPS permanent et facilite l’évolution si le nombre de fontaines augmente.
+
+#### 4. Alternative “tout-en-un” avec Firebase
+Pour éviter de gérer un serveur séparé, il est possible de **réécrire le backend en Firebase Functions (Node.js)**.  
+
+- **Avantages** : tout est sur Firebase, HTTPS automatique, CORS géré, pas de serveur à maintenir.  
+- **Inconvénients** : il faudra passer de Python à JavaScript/TypeScript et certaines librairies Python ne seront plus disponibles.
+
+---
+
+### Conclusion
+
+Pour notre prototype, **Firebase Hosting + FastAPI sur Raspberry Pi** peu suffire  
+
+Pour un déploiement plus stable et évolutif, il faudra :  
+- Configurer correctement CORS et HTTPS pour FastAPI,  
+- Ou envisager de migrer le backend sur un serveur cloud ou vers Firebase Functions pour tout centraliser.  
+
+Cette approche reste simple, sécurisée et compatible avec le front React, tout en laissant la porte ouverte à des améliorations
