@@ -24,7 +24,15 @@ Au niveau des Objectifs de Développement Durable :
 
 ### C. Liste des contraintes (techniques, financières, technologiques, utilisateurs, …) <br>
 
-A COMPLETER
+**Techniques**
+- Le prototype repose sur un Raspberry Pi 5 pour le traitement et la transmission des données
+- Le dispositif doit pouvoir transmettre les données vers une base centralisée (Firebase) pour permettre l’agrégation et le classement des données entre plusieurs fontaines
+- Il est nécessaire de mesurer avec précision le débit et le volume d’eau distribué par la fontaine pour permettre le calcul fiable de plastique économisé
+- Le projet inclut un système de création de session pour la connexion des utilisateurs à la machine, une fonctionnalité que l’équipe n’a jamais implémentée auparavant, ajoutant un niveau de complexité technique
 
-- Nous devons faire un système de création de session pour la connexion à la machine, ce que nous n'avons jamais fait auparavant
-- Budget limité face au besoin d'acheter ou de se procurer du matériel physique pour la fontaine
+**Financières**
+- Le budget pour le prototype est limité, ce qui restreint le choix du matériel et des composants électroniques. Il faudra donc optimiser les achats et privilégier les solutions économiques tout en garantissant la fiabilité du système
+
+**Technologiques**
+- L’hébergement et le traitement des données reposent sur Firebase, qui offre des fonctionnalités pratiques mais présente des limitations liées aux quotas gratuits (nombre de requêtes, stockage, bande passante). Pour le projet, nous ne devrions pas rencontrer de problème de ce coté la 
+- Il faudra concevoir le système en tenant compte de ces limites pour éviter les interruptions de service ou les surcoûts
