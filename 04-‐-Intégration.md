@@ -1,9 +1,9 @@
-Dans ce projet, plusieurs cours du cursus ont été intégré à la réalisation.
+Ce projet intègre plusieurs disciplines du cursus de TI
 
-Le projet étant un fontaine physique, de nombreux composants électroniques sont nécéssaire tel qu'une pompe, des bouttons, un flotteur...connectés à un Raspberry Pi, les connaissances quant à l'utilisation efficace de ces ressources nous viennent du cours d'électronique digitale.
+Étant donné qu’il s’agit d’une fontaine physique, de nombreux composants électroniques sont nécessaires tels qu’une pompe, des boutons, un flotteur… tous connectés à un **Raspberry Pi**. Les compétences acquises lors du cours d’électronique digitale nous permettent de manipuler et d’utiliser efficacement ces composants.
 
-Nous développons aussi plusieurs formes d'application mobile et web, appelant les compétences des trois cours de développement informatique
+Le développement des applications web et mobiles mobilise les connaissances issues des différents cours de développement informatique.
 
-Nous abordons également la sécurité et la protection des données, essentielles pour préserver la confidentialité des informations utilisateur.
+Nous prenons également en compte la **sécurité et la protection des données**, afin de garantir la confidentialité des informations des utilisateurs.
 
-Ainsi, ce projet met en pratique les connaissances théoriques tout en explorant des enjeux concrets et actuels de l’IoT.
+Ainsi, ce projet permet de **mettre en pratique les connaissances théoriques** tout en explorant les **défis concrets et actuels de l’IoT**.
