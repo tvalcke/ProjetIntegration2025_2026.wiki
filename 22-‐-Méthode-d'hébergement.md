@@ -31,7 +31,7 @@ Après, l'app disponible en ligne avec HTTPS automatique, reliée directement à
 
 ---------------------------------------------------
 
-# MAIS
+# ***CEPENDANT***
 
 ---------------------------------------------------
 
