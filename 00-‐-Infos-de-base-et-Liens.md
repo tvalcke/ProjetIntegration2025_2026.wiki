@@ -4,6 +4,11 @@
 - Thomas Preat
 - Denis Sabaceag
 - Arnaud Roquet
+
+Fontaine Jemlo
+
+Le projet consiste en un réseau de fontaines connectées entre elles dans un même établissement, possédant un écran embarqué qui permet de voir l'eau qui a été consommée dans l'établissement, ainsi que la quantité de plastique qui a été économisée.
+
 ### B. lien vers le résumé des activités <br>
 ### C. lien vers l'application <br>
 ### D. lien vers le gestionnaire de sources <br>
