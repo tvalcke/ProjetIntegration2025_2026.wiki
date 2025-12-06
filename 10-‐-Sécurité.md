@@ -5,5 +5,6 @@ Un   document expliquant la mise en place de la sécurité doit être fourni et 
 Un   diagramme de flux de données est attendu
 
 Je mets quelque points ici n'hesite pas a trier - Thomas Girboux
+
 utilisation d'un jwt pour la page admin
 Verification backend
