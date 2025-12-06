@@ -4,14 +4,14 @@ Expliqer le déploiement de   votre application.
 
 # Voici les différentes méthodes dh'hébergement envisagées
 
-Option | Description | Avantages | Inconvénients | Coût estimé
--- | -- | -- | -- | --
-1. Firebase Hosting | Héberge directement un site statique (ex : build React), avec intégration Firestore / Auth / Functions. | - Intégration parfaite avec Firebase   - Déploiement ultra simple (firebase deploy)  - HTTPS + CDN inclus  - Versionnage & rollback | - Pas de backend Python possible  - Pas adapté aux APIs FastAPI | Gratuit (<10 Go) puis ~0,026 $/Go
-2. Vercel / Netlify | Plateformes modernes pour héberger le front (React, Next, Vue…), avec fonctions serverless. | - Déploiement automatique depuis GitHub  - CDN + HTTPS  - Simple à configurer | - API serverless limitée (10–30 s)  - Pas optimal pour backend persistant | Gratuit pour petits projets
-3. Docker + VPS | On embarque l’app dans un conteneur Docker et on la déploie sur un VPS (OVH, Hetzner…). | - Contrôle total  - Peut héberger backend + services  - Scalable | - Configuration technique lourde  - Maintenance continue | ~5–10€/mois
-4. GitHub Pages | Hébergement 100% gratuit uniquement pour sites statiques. | - Gratuit  - Simple  - Intégré à GitHub | - Pas d’API possible  - Pas de backend | Gratuit
-5. Google Cloud Storage + Load Balancer | Héberge un site statique dans un bucket GCP, servi via un load balancer. | - Haute disponibilité  - Scalabilité professionnelle | - Très complexe  - Surchargé pour un projet scolaire | Coût selon trafic
-6. Render | Plateforme d’hébergement simplifiée pour services backend (FastAPI), workers, bases de données et static web. | - Déploiement automatique depuis GitHub  - Supporte Python/FastAPI nativement  - HTTPS auto  - Pas de maintenance serveur  - Gratuit en mode test | - Mise en veille des free plans (cold start)  - Limité si beaucoup de trafic | Gratuit (plan free)  Plans pro dès 7–10€/mois
+| Option | Description | Avantages | Inconvénients | Coût estimé |
+|--------|-------------|-----------|---------------|-------------|
+| **1. Firebase Hosting** | Héberge un site statique (ex: build React) avec intégration Firestore / Auth / Functions. | - Intégration parfaite avec Firebase <br> - Déploiement simple (`firebase deploy`) <br> - HTTPS et CDN inclus <br> - Rollback facile | - Pas de backend Python possible <br> - Limité aux apps statiques | Gratuit (<10 Go), puis ~0,026 $/Go |
+| **2. Vercel / Netlify** | Plateformes modernes pour héberger du front JavaScript avec fonctions serverless. | - Build & déploiement automatiques <br> - CDN + HTTPS <br> - Simple à utiliser | - Fonctions serverless limitées <br> - Pas optimal pour backend FastAPI | Gratuit (projets simples) |
+| **3. Docker + VPS** | Déploiement dans un conteneur Docker sur un serveur VPS. | - Contrôle total <br> - Scalable <br> - Peut héberger plusieurs services | - Configuration plus complexe <br> - Maintenance serveur | ~5–10€/mois |
+| **4. GitHub Pages** | Hébergement gratuit pour sites statiques. | - 100% gratuit <br> - Facile <br> - Intégration GitHub | - Pas de backend possible <br> - Pas de build automatique | Gratuit |
+| **5. Google Cloud Storage + Load Balancer** | Build React stocké dans un bucket GCP et servi via un load balancer. | - Très scalable <br> - Production-ready | - Mise en place complexe <br> - Surdimensionné pour un projet scolaire | Coût selon trafic |
+| **6. Render** | Héberge des services backend (FastAPI), bases de données, workers… | - Support natif de FastAPI/Python <br> - HTTPS auto <br> - Déploiement GitHub <br> - Pas de maintenance serveur | - Mise en veille sur plan gratuit <br> - Temps de cold start | Gratuit (plan Free), plans Pro à partir de 7–10€/mois |
 
 </body></html><!--EndFragment-->
 </body>
