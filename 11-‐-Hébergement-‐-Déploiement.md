@@ -71,5 +71,5 @@ Dans notre cas, ces alternatives ne sont pas nécessaires grâce à la simplicit
 
 ### Conclusion
 
-Pour notre prototype, **Firebase Hosting + Renderer pour le Front et le Back est adequat, Ceci permets un deploiment rapide de nos services.
+Pour notre prototype, **Firebase Hosting + Renderer pour le Front et le Back est adequat, Celle ci permets un deploiment rapide de nos services.
 
