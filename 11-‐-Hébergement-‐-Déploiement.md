@@ -13,10 +13,6 @@ Expliqer le déploiement de   votre application.
 | **5. Google Cloud Storage + Load Balancer** | Build React stocké dans un bucket GCP et servi via un load balancer. | - Très scalable <br> - Production-ready | - Mise en place complexe <br> - Surdimensionné pour un projet scolaire | Coût selon trafic |
 | **6. Render** | Héberge des services backend (FastAPI), bases de données, workers… | - Support natif de FastAPI/Python <br> - HTTPS auto <br> - Déploiement GitHub <br> - Pas de maintenance serveur | - Mise en veille sur plan gratuit <br> - Temps de cold start | Gratuit (plan Free), plans Pro à partir de 7–10€/mois |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
 --------------------------
 
 Selon ce que j'ai vu, **firebase hosting** me semble le plus adapté à la fontaine. L'hébergement et le backend seront suir la meme plateforme donc on n'aura pas à configuter d'API intermédiaire. Le déploiement avec via `firebase deploy` est visiblement assez simple et la sécurité se gère seule.
