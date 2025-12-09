@@ -52,21 +52,6 @@ Périmètre : code, serveurs, DB, CI/CD, secrets, flux réseau, Pi.
 * RBAC côté backend
 * Rate-limiting et verrouillage de compte
 
-```python
-from fastapi import Depends, HTTPException, status
-from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
-import jwt
-
-security = HTTPBearer()
-JWT_SECRET = os.getenv("JWT_SECRET")
-
-def verify_jwt(creds: HTTPAuthorizationCredentials = Depends(security)):
-    try:
-        return jwt.decode(creds.credentials, JWT_SECRET, algorithms=["HS256"])
-    except jwt.PyJWTError:
-        raise HTTPException(status_code=401, detail="Invalid token")
-```
-
 ### 4.2 Transport et CORS
 
 * HTTPS obligatoire (Render fournit TLS)
