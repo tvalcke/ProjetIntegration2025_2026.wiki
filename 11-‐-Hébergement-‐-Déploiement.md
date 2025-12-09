@@ -73,10 +73,5 @@ Pour éviter de gérer un serveur séparé, il est possible de **réécrire le b
 
 ### Conclusion
 
-Pour notre prototype, **Firebase Hosting + FastAPI sur Raspberry Pi** peu suffire  
+Pour notre prototype, **Firebase Hosting + Renderer pour le Front et le Back est adequat, Ceci permets un deploiment rapide de nos services.
 
-Pour un déploiement plus stable et évolutif, il faudra :  
-- Configurer correctement CORS et HTTPS pour FastAPI,  
-- Ou envisager de migrer le backend sur un serveur cloud ou vers Firebase Functions pour tout centraliser.  
-
-Cette approche reste simple, sécurisée et compatible avec le front React, tout en laissant la porte ouverte à des améliorations
