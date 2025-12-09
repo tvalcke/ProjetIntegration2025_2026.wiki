@@ -8,3 +8,6 @@ Liens vers   Teams des Vidéos personnelles de présentation des US perso (à re
 * Une explication technique   détaillée du fonctionnement de la US
 (selon les cas : schémas   techniques, fonctionnement et code frontend et backend, api utilisée,   utilisation base de données, logique réseau, configuration, etc…)
 * ce qui a été mis en place   pour tester
+
+# US Perso Thomas Préat
+https://teams.microsoft.com/l/message/19:ee8a912fff6e4e198501a3de00223c49@thread.tacv2/1765313444336?tenantId=21936fc0-be19-4e1b-ad89-4def5c23b4cb&groupId=984fdc18-b450-42f6-bb2e-9f22d4aa89fe&parentMessageId=1765313444336&teamName=%5B2025%5D%20T304%20Projet%20d'int%C3%A9gration%20et%20gestion%20de%20projet%20avanc%C3%A9&channelName=G04-SmokeOnTheWater%20(Fontaine)&createdTime=1765313444336&ngc=true
