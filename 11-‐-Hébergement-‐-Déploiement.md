@@ -42,28 +42,30 @@ Après, l'app disponible en ligne avec HTTPS automatique, reliée directement à
 
 ### Ajustements et alternatives à prévoir
 
-Actuellement, notre solution **Firebase Hosting + FastAPI sur Raspberry Pi** fonctionne bien pour le prototype. Cependant, il y a quelques points à prendre en compte pour que tout se passe au mieux :  
+Actuellement, notre solution consiste à héberger le front-end et le back-end sur Render. Ce choix est particulièrement adapté à notre projet, car il permet d’avoir l’intégralité de l’application sur une seule plateforme, avec une configuration simplifiée et un déploiement unifié. Toutefois, certains points doivent être anticipés pour garantir un fonctionnement optimal.
 
-#### 1. CORS et accès à l’API
-Le front React est hébergé sur Firebase Hosting tandis que FastAPI tourne sur le Raspberry Pi. Il faudra donc **configurer correctement CORS** sur FastAPI pour que le front puisse communiquer avec le backend.  
-Sans cette configuration, les appels API risquent d’être bloqués par le navigateur pour des raisons de sécurité.
+Render fournit automatiquement :
 
-#### 2. Accès externe et HTTPS
-Pour que l’application web fonctionne hors du réseau local, le Raspberry Pi doit être accessible depuis Internet.  
-Deux solutions possibles :  
-- **Ouvrir un port** sur notre box/routeur et sécuriser l’accès avec HTTPS (par exemple via Let’s Encrypt).  
-- Utiliser un **tunnel sécurisé** (Cloudflare Tunnel, Ngrok…) pour exposer l’API sans se compliquer avec la config réseau.
+* un nom de domaine pour chaque service
 
-#### 3. Maintenance et fiabilité
-Comme le backend tourne sur le Raspberry Pi, il n’est pas managé. Une panne ou une mise à jour du Pi peut interrompre l’accès à l’API.  
+* un certificat HTTPS
 
-Si le projet devait évoluer et être utilisé par plusieurs écoles/ entreprises, il serait préférable de **déplacer le backend sur un serveur cloud** (Railway ou Render par exemple), compatible Python/FastAPI. Cela simplifie la maintenance, garantit un accès HTTPS permanent et facilite l’évolution si le nombre de fontaines augmente.
+* une configuration réseau sécurisée
 
-#### 4. Alternative “tout-en-un” avec Firebase
-Pour éviter de gérer un serveur séparé, il est possible de **réécrire le backend en Firebase Functions (Node.js)**.  
+Cela signifie qu’aucune manipulation réseau ou configuration complexe ne sont nécessaires (contrairement aux déploiements locaux sur Raspberry Pi).
+Le front React et l’API FastAPI deviennent immédiatement accessibles depuis n’importe quel navigateur, sans tunnel ni ouverture de ports.
 
-- **Avantages** : tout est sur Firebase, HTTPS automatique, CORS géré, pas de serveur à maintenir.  
-- **Inconvénients** : il faudra passer de Python à JavaScript/TypeScript et certaines librairies Python ne seront plus disponibles.
+
+Dans le cadre d’un prototype, Render est parfaitement adapté.
+Cependant, pour des solutions plus complexes ou très scalables, d’autres options existent :
+
+* Firebase Hosting + Functions : idéal pour une architecture 100% serverless, mais nécessite de réécrire le backend en JavaScript/TypeScript.
+
+* VPS + Docker : flexible et robuste, mais demande plus de configuration et de maintenance.
+
+* Railway : similaire à Render, très simple et efficace pour FastAPI.
+
+Dans notre cas, ces alternatives ne sont pas nécessaires grâce à la simplicité et l’efficacité de Render.
 
 ---
 
