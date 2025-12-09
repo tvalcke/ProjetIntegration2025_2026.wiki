@@ -1,6 +1,12 @@
-Ce projet intègre plusieurs disciplines du cursus de TI
+# Ce projet intègre plusieurs disciplines du cursus de TI
 
-Étant donné qu’il s’agit d’une fontaine physique, de nombreux composants électroniques sont nécessaires tels qu’une pompe, des boutons, un flotteur… tous connectés à un **Raspberry Pi**. Les compétences acquises lors du cours d’électronique digitale nous permettent de manipuler et d’utiliser efficacement ces composants.
+## Partie Physique
+
+## Partie Electrique
+
+## Partie Developpement web 
+
+## Partie Securité des réseaux 
 
 Le développement des applications web et mobiles mobilise les connaissances issues des différents cours de développement informatique.
 
