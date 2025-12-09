@@ -4,9 +4,13 @@ Quels outils utiles avez-vous   utilisés pour gérer votre projet ? Comment ?
 (En lien avec le cours de gestion de projet.)
 
 # Automisation/lien avec gestion de projet
-On a utilisé des actions github pour automatisé les tests a chaque pr vers le main
+On a utilisé des actions github pour automatisé les tests a chaque pr vers le main.
+
+Voici une example des tests CI en fonctionnement:
 
 <img width="798" height="625" alt="image" src="https://github.com/user-attachments/assets/1f9cb542-c853-4cf6-a9e4-aa3070a39939" />
+
+Voici notre pipline Github Actions:
 
 ```
 name: Full CI Pipeline
