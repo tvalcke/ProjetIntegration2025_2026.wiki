@@ -1,4 +1,4 @@
-# Ce projet intègre plusieurs disciplines du cursus de TI
+# Notre projet intègre plusieurs disciplines du cursus de TI
 
 ## Partie Physique
 
