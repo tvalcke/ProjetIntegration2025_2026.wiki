@@ -36,7 +36,7 @@ Aucun test E2E n’est défini dans ce pipeline. Aucun framework comme Cypress o
 
 Le pipeline ne couvre pas les tests physiques liés au Raspberry Pi ou aux prototypes matériels. Ces tests doivent être réalisés séparément, probablement en environnement local ou sur le matériel réel.
 Des tests de fuite d’eau et de résistance aux chutes ont également été effectués sur la fontaine, afin de simuler d’éventuels imprévus. Ces essais permettent d’adapter la fontaine à un environnement scolaire et d’en assurer la fiabilité.
----
+
 
 ## E. Bilan
 
@@ -46,3 +46,5 @@ Dans ce pipeline CI, nous avons réalisé principalement des **tests unitaires**
 - **Type de tests ?** Principalement unitaires, avec quelques aspects pouvant toucher l’intégration côté back-end.  
 
 **Point de vue :** Le pipeline CI assure une couverture de base sur le code et permet de détecter rapidement les régressions. Pour un projet complet, il serait souhaitable d’ajouter des tests d’intégration plus poussés, des tests E2E pour valider les parcours utilisateur, ainsi que des tests physiques sur le Raspberry Pi.
+
+***
