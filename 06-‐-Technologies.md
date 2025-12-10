@@ -39,10 +39,13 @@ Côté matériel, nous utilisons un Raspberry Pi 5.
 
 Le besoin d'un Pi 5 se justifie par l'utilisation d'un écran embarqué à la fontaine, nécessitant donc un appareil plus puissant afin d'afficher les animations plus conséquentes de notre site.
 
-Nous utilisons également une pompe pour faire sortir l'eau, ainsi qu'un flotteur pour savoir quand le réservoir est vide.
+Nous utilisons également une pompe pour faire circuler l’eau, ainsi qu’un flotteur permettant de détecter lorsque le réservoir est vide.
 
-L'armature de la fontaine sera faite en bois, afin de garantir un montage facile et peu couteux, facilement adaptable si un changement se présente au niveua physique.
+L’armature de la fontaine sera réalisée en bois afin d’assurer un montage simple, économique et facilement modifiable en cas d’ajustement au niveau de la structure physique.
+Un système de drainage de l’eau sera intégré, accompagné de différents accessoires, tels que des entonnoirs, pour diriger proprement l’eau vers les gourdes. La réserve d’eau pourra être remplacée sans difficulté, et le réservoir de drainage sera conçu pour être facilement vidé.
 
+Un système antichute, basé sur un pied lourd provenant d’une lampe, sera utilisé pour garantir la stabilité de la fontaine.
+Enfin, des boutons imprimés en 3D, soigneusement intégrés à la structure, assureront une utilisation fluide et sans imprévus.
 
 ## Outils et workflow
 
