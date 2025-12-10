@@ -35,7 +35,7 @@ Aucun test E2E n’est défini dans ce pipeline. Aucun framework comme Cypress o
 ## D. Tests physiques
 
 Le pipeline ne couvre pas les tests physiques liés au Raspberry Pi ou aux prototypes matériels. Ces tests doivent être réalisés séparément, probablement en environnement local ou sur le matériel réel.
-
+Des tests de fuite d’eau et de résistance aux chutes ont également été effectués sur la fontaine, afin de simuler d’éventuels imprévus. Ces essais permettent d’adapter la fontaine à un environnement scolaire et d’en assurer la fiabilité.
 ---
 
 ## E. Bilan
