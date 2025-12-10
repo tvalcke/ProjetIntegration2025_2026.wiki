@@ -13,7 +13,7 @@ Cette partie du projet repose sur les disciplines d’électricité et d’élec
 
 Nous concevrons un site web doté de plusieurs fonctionnalités. Cela nécessite une bonne connaissance et maîtrise des différents langages et outils de programmation (HTML, CSS, JavaScript, etc.), intégrant ainsi plusieurs notions étudiées au cours de notre formation. 
 
-### BackEnd 
+### Back-End 
 
 Cette partie implique également une maîtrise des bases de données et des compétences acquises lors des cours de développement informatique de l’année précédente.
 
