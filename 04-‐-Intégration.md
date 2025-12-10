@@ -26,6 +26,13 @@ La sécurité des données y occupe une place essentielle pour garantir la confi
 
 La création d’une application nécessitera la maîtrise des outils de développement et la mise en pratique des notions vues dans les cours de développement informatique.
 
+## Partie Anthropologie et Déontologie
 
+L’idée de notre projet s’inscrit dans une démarche profondément ancrée dans les valeurs du développement durable et de la responsabilité collective.
+Au-delà de l’aspect technique, la fontaine représente une réflexion sur nos habitudes de consommation et leur impact sur la société et l’environnement. En encourageant l’utilisation de gourdes réutilisables plutôt que de bouteilles en plastique à usage unique, notre projet cherche à promouvoir un comportement plus respectueux envers la nature et la communauté.
+
+Sur le plan anthropologique, la fontaine vise à créer un lien entre les individus, favorisant le partage, la convivialité et une prise de conscience commune autour de la gestion responsable des ressources. Elle incarne une volonté de repenser notre rapport à l’eau, bien vital, dans une logique de respect et de durabilité.
+
+Du point de vue déontologique, le projet met en avant des valeurs d’éthique environnementale et sociale. Il s’agit de concevoir une solution écologique tout en respectant les principes de transparence, de responsabilité et de respect des utilisateurs. L’utilisation de matériaux recyclés, la sécurité du dispositif et la protection des données des utilisateurs illustrent notre engagement envers un développement technologique à la fois durable et éthique.
 
 
