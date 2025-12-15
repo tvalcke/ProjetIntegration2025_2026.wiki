@@ -29,7 +29,11 @@ Les réponses à ces questions ne sont pas forcément si simple à trouver, et n
 
 Voici certaines pistes que nous avons pu suivre:
 
-Est ce que les gens vont réelement utiliser cet appareil ?
-- Des gens utiliseront probablement cet appareil, il ne devrait pas être jeté pour rien car le fait de boire est un besoin fondamental, un des éléments principaux est l'appel à l'action via un classement, nous espérons qu'une compétition entre amis/départements/etc poussera à une utilisation plus importante de l'appareil, ne le rendant pas inutile, mais bien un remplacement à une fontaine standard
+**Est ce que les gens vont réelement utiliser cet appareil ?**
+- Des gens utiliseront probablement cet appareil, il ne devrait pas être jeté pour rien car le fait de boire est un besoin fondamental, un des éléments principaux est l'appel à l'action via un classement, nous espérons qu'une compétition entre amis/départements/etc poussera à une utilisation plus importante de l'appareil, ne le rendant pas inutile, mais bien un remplacement à une fontaine standard.
 
-il est assez modulaire donc si jamais un élément venait à être cassé, il peut être remplacé sans devoir
+**Est ce que l'utilisation de la fontaine fera une différence sur le plastique vendu ?**
+- Nous ne pouvons pas quantifier l'impact positif que la fontaine aura au niveau de la vente de bouteille en plastique, nous partons du principe que chaque bouteille économisée est une bonne chose et que le but de l'appareil est de faire en sorte que le plus de personne l'utilise plutôt que d'acheter leurs bouteilles d'eau.
+
+**Est ce que la production des matériaux de la fontaine n'est pas trop polluante par rapport à l'impact positif ?**
+- Ce point ci est difficile à estimer, nous ne connaissons pas précisément l'impact négatif sur l'environnement sortant des matériaux que nous utilisons pour la fontaine. En revanche, nous avons décidé d'utiliser des matériaux qui sont facile à se procurer, et la fontaine est faite de manière modulaire dans le cas où, si un des éléments venait à ne plus être fonctionnel, nous pouvons uniquement changer celui là, afin de limiter la quantité de matériel produit nécéssaire sur la durée de vie de la fontaine.
