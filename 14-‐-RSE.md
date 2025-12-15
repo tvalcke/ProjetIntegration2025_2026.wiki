@@ -44,8 +44,8 @@ _**Est ce que la maintenance de l'appareil (base de données qui tourne etc) ne 
 _**- Est ce un problème qui ne peut qu'être réglé par du numérique ?**_
 Non, clairement pas. Le gaspillage plastique lié aux bouteilles d’eau et la surconsommation de ressources peuvent être atténués sans recourir au numérique. Il existe des mesures classiques, peu coûteuses et efficaces :
 
--des affiches de sensibilisation,
--des campagnes internes sur la réduction du plastique,
--la mise en avant de points d’eau gratuits,
--ou même la suppression partielle des distributeurs de bouteilles.
+- des affiches de sensibilisation,
+- des campagnes internes sur la réduction du plastique,
+- la mise en avant de points d’eau gratuits,
+- ou même la suppression partielle des distributeurs de bouteilles.
 Ces solutions ont déjà fait leurs preuves dans de nombreux établissements.
