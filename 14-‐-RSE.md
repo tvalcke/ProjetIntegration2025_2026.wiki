@@ -48,4 +48,41 @@ Non, clairement pas. Le gaspillage plastique lié aux bouteilles d’eau et la s
 - des campagnes internes sur la réduction du plastique,
 - la mise en avant de points d’eau gratuits,
 - ou même la suppression partielle des distributeurs de bouteilles.
+
 Ces solutions ont déjà fait leurs preuves dans de nombreux établissements.
+
+---
+
+Alors pourquoi numériser ? La solution est-elle réellement nécessaire ?
+
+La numérisation n’est pas indispensable, mais elle apporte des bénéfices spécifiques que les outils traditionnels ne peuvent pas offrir dans la même mesure.
+
+1. Mesure précise et en temps réel
+
+- Le suivi numérique permet de connaître exactement la quantité d’eau distribuée et la quantité de plastique évitée.
+
+- Ces données objectives rendent l’impact plus concret et plus motivant.
+
+2. Engagement renforcé grâce à la gamification
+
+- La dimension ludique (classements, défis entre départements, objectifs collectifs) augmente significativement l’implication.
+
+- Le numérique permet de maintenir cette dynamique sur la durée.
+
+3. Retour direct aux utilisateurs
+
+- Voir « en direct » son impact écologique après chaque utilisation renforce positivement le comportement durable.
+
+- Les affiches n’ont pas cet effet immédiat.
+
+4. Centralisation et transparence des résultats
+
+- Le numérique facilite la publication régulière de données fiables à l’échelle de toute l’école.
+
+- Cela améliore la communication RSE et la crédibilité de l’action.
+
+5. Solidification de l’initiative
+
+- Les campagnes d’affichage ont tendance à s’essouffler.
+
+- Un système numérique maintient l’attention grâce à ses retours instantanés et à ses évolutions possibles.
