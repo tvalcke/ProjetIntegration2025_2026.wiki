@@ -14,7 +14,7 @@ Au niveau des Objectifs de Développement Durable :
 
 - ODD 13 (Lutte contre le changement climatique) : bien que plus indirect, la réduction de la production, du transport et de l’élimination du plastique contribue à diminuer les émissions de gaz à effet de serre associées. De plus, améliorer l’efficacité de l’usage de l’eau (et éviter de transporter de l’eau embouteillée) peut avoir un effet favorable sur l’empreinte carbone.
 
---
+---
 
 Les ODD et une bonne intention ne suffisent pas à avoir un impact positif écologiquement, des questions se sont posées quant à la légitimité du projet:
 
