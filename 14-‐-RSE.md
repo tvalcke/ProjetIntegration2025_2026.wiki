@@ -86,3 +86,14 @@ _**5. Solidification de l’initiative**_
    - Les campagnes d’affichage ont tendance à s’essouffler.
 
    - Un système numérique maintient l’attention grâce à ses retours instantanés et à ses évolutions possibles.
+
+---
+
+Alors, est-ce vraiment nécessaire ?
+
+Non, pas absolument.
+Mais oui, c'est utile, et même stratégique.
+
+La numérisation n’est pas une obligation mais un amplificateur d’impact : elle rend une action simple plus visible, plus engageante et plus mesurable. Là où les affiches informent, le système numérique motive. Là où la sensibilisation parle d’impact, l’outil montre l’impact.
+
+C’est justement dans cette logique que la solution prend tout son sens RSE : _**encourager durablement un comportement responsable par une approche plus interactive et plus valorisante que les alternatives non numériques.**_
