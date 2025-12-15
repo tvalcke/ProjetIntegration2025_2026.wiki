@@ -29,11 +29,23 @@ Les réponses à ces questions ne sont pas forcément si simple à trouver, et n
 
 Voici certaines pistes que nous avons pu suivre:
 
-**Est ce que les gens vont réelement utiliser cet appareil ?**
+_**Est ce que les gens vont réelement utiliser cet appareil ?**_
 - Des gens utiliseront probablement cet appareil, il ne devrait pas être jeté pour rien car le fait de boire est un besoin fondamental, un des éléments principaux est l'appel à l'action via un classement, nous espérons qu'une compétition entre amis/départements/etc poussera à une utilisation plus importante de l'appareil, ne le rendant pas inutile, mais bien un remplacement à une fontaine standard.
 
-**Est ce que l'utilisation de la fontaine fera une différence sur le plastique vendu ?**
-- Nous ne pouvons pas quantifier l'impact positif que la fontaine aura au niveau de la vente de bouteille en plastique, nous partons du principe que chaque bouteille économisée est une bonne chose et que le but de l'appareil est de faire en sorte que le plus de personne l'utilise plutôt que d'acheter leurs bouteilles d'eau.
+_**Est ce que l'utilisation de la fontaine fera une différence sur le plastique vendu ?**_
+- Nous ne pouvons pas quantifier l'impact positif que la fontaine aura au niveau de la vente de bouteille en plastique, nous partons du principe que chaque bouteille économisée est une bonne chose et que le but de l'appareil est de faire en sorte que le plus de personne possible l'utilise plutôt que d'acheter leurs bouteilles d'eau.
 
-**Est ce que la production des matériaux de la fontaine n'est pas trop polluante par rapport à l'impact positif ?**
-- Ce point ci est difficile à estimer, nous ne connaissons pas précisément l'impact négatif sur l'environnement sortant des matériaux que nous utilisons pour la fontaine. En revanche, nous avons décidé d'utiliser des matériaux qui sont facile à se procurer, et la fontaine est faite de manière modulaire dans le cas où, si un des éléments venait à ne plus être fonctionnel, nous pouvons uniquement changer celui là, afin de limiter la quantité de matériel produit nécéssaire sur la durée de vie de la fontaine.
+_**Est ce que la production des matériaux de la fontaine n'est pas trop polluante par rapport à l'impact positif ?**_
+- Ce point ci est difficile à estimer, nous ne connaissons pas précisément l'impact négatif sur l'environnement sortant des matériaux que nous utilisons pour la fontaine, et nous ne pouvons pas savoir combien de pastique sera économisé. En revanche, nous avons décidé d'utiliser des matériaux qui sont facile à se procurer, et la fontaine est faite de manière modulaire dans le cas où, si un des éléments venait à ne plus être fonctionnel, nous pouvons uniquement changer celui là, afin de limiter la quantité de matériel produit nécéssaire sur la durée de vie de la fontaine.
+
+_**Est ce que la maintenance de l'appareil (base de données qui tourne etc) ne compromet pas l'impact positif ?**_
+- Il est aussi difficile d'estimer ce point, nous ne pouvons pas savoir exactement à quel point notre base de données pollue. Nous avons tout de même prit un maximum de mesure pour limiter notre impact négatif, la base de données ne stocke que les infos les plus importantes, nous essayons le plus possible de ne garder que des choses réelement utiles dessus afin de moins consommer.
+
+_**- Est ce un problème qui ne peut qu'être réglé par du numérique ?**_
+Non, clairement pas. Le gaspillage plastique lié aux bouteilles d’eau et la surconsommation de ressources peuvent être atténués sans recourir au numérique. Il existe des mesures classiques, peu coûteuses et efficaces :
+
+-des affiches de sensibilisation,
+-des campagnes internes sur la réduction du plastique,
+-la mise en avant de points d’eau gratuits,
+-ou même la suppression partielle des distributeurs de bouteilles.
+Ces solutions ont déjà fait leurs preuves dans de nombreux établissements.
