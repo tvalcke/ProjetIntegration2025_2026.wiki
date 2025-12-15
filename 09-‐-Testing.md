@@ -49,6 +49,7 @@ Thomas Préat:
 Pour la partie physique, j'ai du réaliser des tests de différents aspects:
 
 - Le cablage, que ce soit pour m'assurer de son bon fonctionnement, ou de sa robustesse, que les cables ne se détachent pas au moindre mouvement
+- Les éléments électroniques, les boutons, transistors ou équivalents, devaient être testé pour assurer le bon fonctionnement du système
 - L'alimentation, de nombreuses heures ont été dédiées à trouver une alimentation qui produit un débit stable pour la pompe
 - Le débit, une fois l'alimentation choisie il fallait faire de nombreux tests du débit de la pompe par rapport au débit annoncé par l'écran de la fontaine
 
@@ -61,4 +62,5 @@ Dans ce pipeline CI, nous avons réalisé principalement des **tests unitaires**
 
 **Point de vue :** Le pipeline CI assure une couverture de base sur le code et permet de détecter rapidement les régressions. Pour un projet complet, il serait souhaitable d’ajouter des tests d’intégration plus poussés, des tests E2E pour valider les parcours utilisateur, ainsi que des tests physiques sur le Raspberry Pi.
 
+La fontaine physique est testée aussi bien physiquement que logiquement
 ***
