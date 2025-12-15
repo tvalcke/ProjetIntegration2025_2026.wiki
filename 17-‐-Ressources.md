@@ -7,4 +7,4 @@ Indiquer tout ce qui a été généré par IA dans le projet ou sa documentation
 
 ---
 
-Une partie de la documentation du wiki a bénéficié de l'aide de ChatGPT, principalement pour avoir de meilleure tournures de phrases, des paragraphes plus lisibles, ou de l'aide sur la syntaxe des wiki github
+Une partie de la documentation du wiki a bénéficié de l'aide de ChatGPT, principalement pour avoir de meilleures tournures de phrases, des paragraphes plus lisibles, ou de l'aide sur la syntaxe des wiki github
