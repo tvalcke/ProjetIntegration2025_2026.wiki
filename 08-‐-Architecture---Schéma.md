@@ -16,6 +16,10 @@ B. Expliquer comment votre   application est structurée
 
 C. Expliquer comment votre DB   est concue
 
+<img width="583" height="572" alt="image" src="https://github.com/user-attachments/assets/ef00da91-843c-43d6-b51b-a80517bd84a3" />
+
+Cette image représente comment les donnéees sont envoyées d'une fontaine vers la DB, chaque élément est séparé d'abord par date, puis par département (par exemple EPHEC01 pour le département LLN, EPHEC02 pour BXL), puis par machine, ici M01, M02, etc, et enfin les données
+
 D. Présenter votre API (s'il y   en a), avec lien vers la documentation
 
 E. Expliquer tout   fonctionnement intéressant au sein de votre projet …
