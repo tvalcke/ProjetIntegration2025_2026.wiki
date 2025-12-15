@@ -27,4 +27,9 @@ Les ODD et une bonne intention ne suffisent pas à avoir un impact positif écol
 
 Les réponses à ces questions ne sont pas forcément si simple à trouver, et nous manquons probablement des ressources pour estimer les impacts réels, après tout, ce n'est qu'un prototype dans un cadre éducatif, mais l'important ici est de se poser la question et de se rendre compte des differents aspects qui impactent le projet, et vice versa.
 
-Voici certaines pistes que nous avons pu suivre
+Voici certaines pistes que nous avons pu suivre:
+
+Est ce que les gens vont réelement utiliser cet appareil ?
+- Des gens utiliseront probablement cet appareil, il ne devrait pas être jeté pour rien car le fait de boire est un besoin fondamental, un des éléments principaux est l'appel à l'action via un classement, nous espérons qu'une compétition entre amis/départements/etc poussera à une utilisation plus importante de l'appareil, ne le rendant pas inutile, mais bien un remplacement à une fontaine standard
+
+il est assez modulaire donc si jamais un élément venait à être cassé, il peut être remplacé sans devoir
