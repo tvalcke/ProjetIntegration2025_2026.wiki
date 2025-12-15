@@ -20,6 +20,5 @@ Malheureusement, les chemins d'accès devaient être absolus, et ne correspondro
 Un autre soucis est que la clé utilisée dans main.py pour faire des modifications sur Firebase est privée, et ne va bien entendu pas être partagée afin d'éviter l'accès à la DB par n'importe qui.
 
 Il existe aussi un fichier clean_processes.sh pour arrêter toutes les instances du backend et du frontend si besoin
-
 Le raspi utilisé a été renommé "jemlo" avec le code "jemlo134"
 ---
