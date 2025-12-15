@@ -18,9 +18,8 @@ Le pipeline CI inclut des tests unitaires pour le front-end et le back-end.
 - **Back-end** : les tests unitaires sont réalisés avec **pytest**, y compris `pytest-asyncio` pour les fonctions asynchrones et `httpx` pour simuler des requêtes HTTP. Les fichiers de test sont situés dans `./tests/thomasgirboux`.  
 - **Code coverage** : le pipeline ne mentionne pas explicitement la génération de rapports de couverture, mais Jest et pytest supportent tous deux cette fonctionnalité si besoin.
 
-***
 
-Thomas Préat:
+1. Thomas Préat:
 
 Mes tests se basent sur le fichier main.py qui tourne directement sur le raspi dans la fontaine, je teste mes méthodes d'envoi vers firebase, les différentes conditions de mon code etc... j'ai un code coverage qui est de 87%, cela s'explique par le nombre important d'éléments de mon code qui dépendent du raspi, des boutons, la pompe,... j'ai pu mock une partie de ces éléments mais pas tout, ce qui n'est pas passé en revue sur le code est passé en revue dans mes tests physiques.
 ---
