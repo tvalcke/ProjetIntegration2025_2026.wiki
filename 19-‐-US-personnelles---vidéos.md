@@ -22,7 +22,7 @@ https://teams.microsoft.com/l/message/19:ee8a912fff6e4e198501a3de00223c49@thread
 
 En production le token est configuré comme secure et smaesite = none
 
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/5b0832e7-7e24-4194-9ccd-ebb2b4707632" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/5b0832e7-7e24-4194-9ccd-ebb2b4707632" />
 
 liens ver un commit example pour ce us:
 
