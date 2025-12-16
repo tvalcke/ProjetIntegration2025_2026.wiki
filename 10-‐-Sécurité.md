@@ -28,7 +28,16 @@ Les risques identifiés incluent les API non authentifiées pouvant provoquer de
 
 ### 4.1 Authentification & JWT
 
-Pour l’administration, l’authentification repose sur des JWT sécurisés en HS256 ou RS256, avec la clé stockée en variable d’environnement. Les tokens ont une durée de vie courte et sont associés à des mécanismes de refresh. Le backend applique un contrôle d’accès basé sur les rôles (RBAC), complété par du rate-limiting et un verrouillage de compte en cas de tentatives répétées.
+Pour l'administration, l'authentification repose sur des JWT sécurisés utilisant HS256, avec des clés stockées dans des variables d'environnement. Les jetons ont une durée de vie courte, prennent en charge les mécanismes de rafraîchissement et intègrent le RBAC avec limitation du débit et verrouillage des comptes après plusieurs tentatives infructueuses.
+
+* Paramètres de sécurité des cookies
+
+Les JWT sont stockés dans des cookies sécurisés, avec secure=True appliqué en production via JWT_SECURE_ENV. Le backend définit les cookies à l'aide de response.set_cookie(key=« access_token », value=access_token, httponly=True, secure=JWT_SECURE_ENV, samesite=JWT_SAMESITE_ENV, max_age=JWT_EXPIRY_MINUTES * 60, domain=JWT_Domain, path="/") pour la protection XSS et CSRF.
+
+* Alignement de la production
+
+En production, secure=True garantit une transmission exclusivement HTTPS, httponly=True empêche l'accès JavaScript et samesite (par exemple, « Strict » ou « Lax ») bloque les requêtes intersites. Une valeur max_age courte correspond à l'expiration du jeton, avec domain/path pour un accès à l'ensemble du site.
+
 
 ### 4.2 Transport et CORS
 
