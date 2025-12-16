@@ -20,3 +20,10 @@ https://teams.microsoft.com/l/message/19:ee8a912fff6e4e198501a3de00223c49@thread
 
 <img width="250" height="271" alt="image" src="https://github.com/user-attachments/assets/ab6181fa-9318-4339-b37e-f88f0f5ef54f" />
 
+En production le token est configuré comme secure et smaesite = none
+
+<img width="1755" height="827" alt="image" src="https://github.com/user-attachments/assets/5b0832e7-7e24-4194-9ccd-ebb2b4707632" />
+
+liens ver un commit example pour ce us:
+
+https://github.com/tvalcke/ProjetIntegration2025_2026/commit/92e7dc6a47f083a4c29a524398f262e08a700c09
